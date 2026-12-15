@@ -21,7 +21,7 @@ rather than guess.
 
 ## Safe with projects you do not trust
 
-Reading a project must never run it. Like its siblings, ElephantScope will:
+Reading a project must never run it. Like every analyzer for CodeCivitas, ElephantScope will:
 
 - never execute or include a PHP file of the project, never run Composer, its scripts or its plugins;
 - read `composer.json` and `composer.lock` as data only;
@@ -31,12 +31,10 @@ Reading a project must never run it. Like its siblings, ElephantScope will:
 
 Free and open source under the [Apache License 2.0](LICENSE). Copyright © 2026 Gregor Dadera.
 
-## Family
+## Made for CodeCivitas
 
-ElephantScope belongs to a small family of code-model servers for CodeCivitas, all named *…Scope*:
-[EcmaScope](https://github.com/gregordadera/EcmaScope) for TypeScript and JavaScript,
-[SerpentScope](https://github.com/gregordadera/SerpentScope) for Python,
-[GopherScope](https://github.com/gregordadera/GopherScope) for Go and
-[IslandScope](https://github.com/gregordadera/IslandScope) for Java and Kotlin.
+ElephantScope writes its model for [CodeCivitas](https://github.com/gregordadera/CodeCivitas), which shows code as a city
+you can walk through with your AI agent. CodeCivitas lists every analyzer it can show, with its languages and status:
+[Where do the facts come from?](https://github.com/gregordadera/CodeCivitas#where-do-the-facts-come-from)
 
 *ElephantScope is not affiliated with the PHP Group.*
